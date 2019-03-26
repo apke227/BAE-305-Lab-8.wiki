@@ -34,7 +34,8 @@
 
 ![breadboard 4](https://github.com/apke227/BAE-305-Lab-8/blob/master/Circuit_4.jpg)
 
-![breadboard 5](
+![breadboard 5](https://github.com/apke227/BAE-305-Lab-8/blob/master/Circuit_5.jpg)
+
 
 ### Test Equipment
 * Fluke Multimeter
