@@ -49,7 +49,15 @@
 
 ### Test Results
 
+![circuit 1 results](https://github.com/apke227/BAE-305-Lab-8/blob/master/Table_2.png)
 
+![circuit 2 results](
+
+![circuit 3 results](
+
+![circuit 4 results](
+
+![circuit 5 results](
 
 ### Discussion
 
