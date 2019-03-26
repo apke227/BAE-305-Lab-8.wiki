@@ -26,6 +26,15 @@
 
 ![resistor values](https://github.com/apke227/BAE-305-Lab-8/blob/master/Table_1.png)
 
+![schematic 1](https://github.com/apke227/BAE-305-Lab-8/blob/master/Lab%208%20Circuit%201.png)
+
+![schematic 2](https://github.com/apke227/BAE-305-Lab-8/blob/master/Lab%208%20Circuit%202.png)
+
+![schematic 3](https://github.com/apke227/BAE-305-Lab-8/blob/master/Lab%208%20Circuit%203.png)
+
+![schematic 4](https://github.com/apke227/BAE-305-Lab-8/blob/master/Lab%208%20Circuit%204.png)
+
+![schematic 5](https://github.com/apke227/BAE-305-Lab-8/blob/master/Lab%208%20Circuit%205.png)
 
 
 ### Test Equipment
