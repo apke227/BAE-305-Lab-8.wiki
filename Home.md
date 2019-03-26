@@ -51,13 +51,13 @@
 
 ![circuit 1 results](https://github.com/apke227/BAE-305-Lab-8/blob/master/Table_2.png)
 
-![circuit 2 results](
+![circuit 2 results](https://github.com/apke227/BAE-305-Lab-8/blob/master/Table_3.png)
 
-![circuit 3 results](
+![circuit 3 results](https://github.com/apke227/BAE-305-Lab-8/blob/master/Table_4.png)
 
-![circuit 4 results](
+![circuit 4 results](https://github.com/apke227/BAE-305-Lab-8/blob/master/Table_5.png)
 
-![circuit 5 results](
+![circuit 5 results](https://github.com/apke227/BAE-305-Lab-8/blob/master/Table_6.png)
 
 ### Discussion
 
