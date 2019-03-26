@@ -24,8 +24,11 @@
 
 ### Assembly Procedures
 
-*** table with actual resistor values ***
-![](https://github.com/apke227/BAE-305-Lab-8/blob/master/Table_1.png)
+![resistor values](https://github.com/apke227/BAE-305-Lab-8/blob/master/Table_1.png)
+
+![breadboard 1](https://github.com/apke227/BAE-305-Lab-8/blob/master/Circuit_1.jpg) 
+
+
 
 ### Test Equipment
 * Fluke Multimeter
@@ -45,4 +48,3 @@
 ### Discussion
 
  
-
