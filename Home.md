@@ -44,8 +44,7 @@
 
 ### Test Procedure
 
-
-
+![code](https://github.com/apke227/BAE-305-Lab-8/blob/master/Lab%208%20Code.png)
 
 
 ### Test Results
