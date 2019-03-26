@@ -7,12 +7,27 @@
 
  
 ### Materials
+* Laptop
+* Arduino Board
+* Breadboard
+* Wires
+* LED
+* Transistor
+* Switch
+* Resistors
+* Transistor
+* Potentiometer
+* Fan
+* Diode
+* DC Power Supply
 
 
 ### Assembly Procedures
 
 
+
 ### Test Equipment
+* Fluke Multimeter
 
 
 
