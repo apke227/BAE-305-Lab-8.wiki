@@ -3,7 +3,7 @@
 ## By: Greta Phillips and Alyssa Kelly
 
 ### Summary
-
+The goal of this lab was to learn how to use transistors as switches or as current control devices. a TIP 31C transistor was used during lab to build various circuits, measure voltages along various points of the circuit, calculate voltage drop across various circuit elements, use Ohm's law to calculate current through various circuit elements and use these measurements and calculations to reflect on the transistor gain, which varies with load. Part 1 of the lab involved constructing five different circuits, each involving a transistor, a switch or a potentiometer, as well as an output source such as an LED or a fan, and measuring and calculating the aforementioned values. Part 2 of the lab involved utilizing the transistor properties and a circuit set up from part 1 to write an Arduino code to control the fan speed to ramp up to full speed over the course of 30 seconds, stay on full speed for 10 seconds, and then ramp down to minimum speed over the course of 30 seconds and repeat. 
 
  
 ### Materials
@@ -26,24 +26,37 @@
 
 ![resistor values](https://github.com/apke227/BAE-305-Lab-8/blob/master/Table_1.png)
 
+Before beginning the lab, the actual resistor values used in circuit construction were measured and recorded.
+
 _schematic 1_
 ![schematic 1](https://github.com/apke227/BAE-305-Lab-8/blob/master/Lab%208%20Circuit%201.png)
+
+To construct circuit 1, a resistor, LED, and a switch were connected in series.
 
 _schematic 2_
 ![schematic 2](https://github.com/apke227/BAE-305-Lab-8/blob/master/Lab%208%20Circuit%202.png)
 
+To construct circuit 2 a switch, transistor, LED and resistors were connected.
+
 _schematic 3_
 ![schematic 3](https://github.com/apke227/BAE-305-Lab-8/blob/master/Lab%208%20Circuit%203.png)
+
+To construct circuit 3, the switch in circuit 2 was replaced with a potentiometer.
 
 _schematic 4_
 ![schematic 4](https://github.com/apke227/BAE-305-Lab-8/blob/master/Lab%208%20Circuit%204.png)
 
+To construct circuit 4, circuit 2 was reconstructed with a fan put in parallel with the LED.
+
 _schematic 5_
 ![schematic 5](https://github.com/apke227/BAE-305-Lab-8/blob/master/Lab%208%20Circuit%205.png)
+
+TO construct circuit 5, circuit 4 was reconstructed with the push button switch was replaced with a potentiometer.
 
 
 ### Test Equipment
 * Fluke Multimeter
+* Arduino Software
 
 
 
