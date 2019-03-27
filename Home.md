@@ -81,6 +81,8 @@ Table 3 reports values collected and measurements taken from circuit 2.
 
 ![circuit 3 results](https://github.com/apke227/BAE-305-Lab-8/blob/master/Table_4.png)
 
+![graph 3](https://github.com/apke227/BAE-305-Lab-8/blob/master/Circuit%203%20graph.png)
+
 Table 4 reports values collected and measurements taken from circuit 3.
 
 ![circuit 4 results](https://github.com/apke227/BAE-305-Lab-8/blob/master/Table_5.png)
@@ -88,6 +90,8 @@ Table 4 reports values collected and measurements taken from circuit 3.
 Table 5 reports values collected and measurements taken from circuit 4.
 
 ![circuit 5 results](https://github.com/apke227/BAE-305-Lab-8/blob/master/Table_6.png)
+
+![graph 5](https://github.com/apke227/BAE-305-Lab-8/blob/master/circuit%205%20graph.png)
 
 Table 6 reports values collected and measurements taken from circuit 5.
 
