@@ -73,14 +73,36 @@ Part 2 of the lab involved creating an Arduino code utilizing the circuit 5 conf
 
 ![circuit 1 results](https://github.com/apke227/BAE-305-Lab-8/blob/master/Table_2.png)
 
+Table 2 reports the values collected and measurements taken of circuit 1. 
+
 ![circuit 2 results](https://github.com/apke227/BAE-305-Lab-8/blob/master/Table_3.png)
+
+Table 3 reports values collected and measurements taken from circuit 2.
 
 ![circuit 3 results](https://github.com/apke227/BAE-305-Lab-8/blob/master/Table_4.png)
 
+Table 4 reports values collected and measurements taken from circuit 3.
+
 ![circuit 4 results](https://github.com/apke227/BAE-305-Lab-8/blob/master/Table_5.png)
+
+Table 5 reports values collected and measurements taken from circuit 4.
 
 ![circuit 5 results](https://github.com/apke227/BAE-305-Lab-8/blob/master/Table_6.png)
 
+Table 6 reports values collected and measurements taken from circuit 5.
+
 ### Discussion
 
+## Circuit 2:
+Discussion Question 1: In circuit 1, because there is only one voltage source, the current through the button is dependent on whether or not the button is pressed or not at a value of 0.01A. However, in circuit 2 there are two voltage sources and the current through the switch is dependent on only the voltage source attached to the switch, with a value of 0.009A.
+
+Discussion Question 2: The voltage drop across Q1 when the LED is on is 0.148 V. At this point the transistor is operating in the saturation region. This is much less than the maximum voltage drop of 1.2V expressed in the data sheet. 
+
+## Circuit 4: 
+Discussion Question 3: The voltage drop across the transistor when the motor is on is 3.021V. This is a much greater value than the  circuit that switched the LED.
+
+Discussion Question 4: The current through the motor when it is on is 0.000772A. This number is extremely small compared to the current through the LED. This is because the voltage drop across the fan motor is greater than that across the LED and therefore dissipates less current due to Ohm's law. Because the switch was only barely aboe to meet the current requirements of the LED, it could not support the motor directly. the transistor switch would be required.
+
+## Part 2:
+Discussion Question 5: 
  
