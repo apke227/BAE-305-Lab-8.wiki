@@ -51,7 +51,7 @@ To construct circuit 4, circuit 2 was reconstructed with a fan put in parallel w
 _schematic 5_
 ![schematic 5](https://github.com/apke227/BAE-305-Lab-8/blob/master/Lab%208%20Circuit%205.png)
 
-TO construct circuit 5, circuit 4 was reconstructed with the push button switch was replaced with a potentiometer.
+To construct circuit 5, circuit 4 was reconstructed with the push button switch replaced with a potentiometer.
 
 
 ### Test Equipment
@@ -59,10 +59,14 @@ TO construct circuit 5, circuit 4 was reconstructed with the push button switch 
 * Arduino Software
 
 
-
 ### Test Procedure
 
+# Part 1:
+For Part 1 of the lab, 5 circuits explained in the set up portion were constructed. Measurements of voltage along various points of each circuit were taken with the switch on and off, as well as with the potentiometer positioned along various points of resistance. These voltage measurements were used to compute the voltage across the circuit components in each of the five circuit configurations. Ohms law was then used to calculate the current through certain components of each circuit. From this, the gain could be calculated.
+
 ![code](https://github.com/apke227/BAE-305-Lab-8/blob/master/Lab%208%20Code.png)
+
+Part 2 of the lab involved creating an Arduino code utilizing the circuit 5 configuration from Part 1. The code was responsible for keeping the fan off for 10 seconds, ramp the fan up to maximum speed over the course of 30 seconds, leave the fan on full speed for 10 seconds, ramp the fan down from maximum speed to off over the course of 30 seconds, and then repeat the loop. By adjusting the PWM based on the input voltages from the potentiometer, the entire 30 seconds could be used to ramp the fan speed up to maximum value and then back down.
 
 
 ### Test Results
