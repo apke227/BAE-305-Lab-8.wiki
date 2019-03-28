@@ -97,16 +97,18 @@ Table 6 reports values collected and measurements taken from circuit 5.
 
 ### Discussion
 
-## Circuit 2:
+#### Circuit 2:
 Discussion Question 1: In circuit 1, because there is only one voltage source, the current through the button is dependent on whether or not the button is pressed or not at a value of 0.01A. However, in circuit 2 there are two voltage sources and the current through the switch is dependent on only the voltage source attached to the switch, with a value of 0.009A.
 
 Discussion Question 2: The voltage drop across Q1 when the LED is on is 0.148 V. At this point the transistor is operating in the saturation region. This is much less than the maximum voltage drop of 1.2V expressed in the data sheet. 
 
-## Circuit 4: 
+#### Circuit 4: 
 Discussion Question 3: The voltage drop across the transistor when the motor is on is 3.021V. This is a much greater value than the  circuit that switched the LED.
 
 Discussion Question 4: The current through the motor when it is on is 0.000772A. This number is extremely small compared to the current through the LED. This is because the voltage drop across the fan motor is greater than that across the LED and therefore dissipates less current due to Ohm's law. Because the switch was only barely aboe to meet the current requirements of the LED, it could not support the motor directly. the transistor switch would be required.
 
-## Part 2:
-Discussion Question 5: 
+#### Part 2:
+Discussion Question 5: Gain was calculated for both circuits 3 and 5. The gain for circuit 3 ranges between approximately 32 and 51 with the the maximum values happening at the extreme values of the potentiometer (lowest resistance and highest resistance). The saturation voltage for circuit 3 was highest at the highest resistance of the potentiometer and lowest at the lowest resistance of the potentiometer. The gain for circuit 5 ranges between 0.17V and 0.02V with the ligh and low values occurring at the highest resistance and lowest resistance of the potentiometer respectively. The saturation voltage for circuit 5 varied between 0.73V and 0.26V with the high and low values occurring at the highest and lowest potentiometer resistances respectively. 
+
+Saturation voltage was also measured for circuits involving a switch rather than a potentiometer. The saturation voltage for circuit 2 varied between 0.14V and 3.62V, whereas the saturation voltage of circuit 4 varied between 1.1V and 4.5V. 
  
